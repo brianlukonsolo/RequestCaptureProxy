@@ -1,3 +1,15 @@
+<p align="center"><img src="docs/site/logo.svg" alt="Request Capture Proxy logo" width="88"></p>
+
+<p align="center">🌐 <strong><a href="https://brianlukonsolo.github.io/RequestCaptureProxy/">Open the project page →</a></strong></p>
+
+<p align="center">🎬 <img src="docs/site/preview.gif" alt="Request Capture Proxy: browser explorer preview, not a running backend" width="760"></p>
+
+## 🌐 Project page
+
+The [project page](https://brianlukonsolo.github.io/RequestCaptureProxy/) explains the implementation and includes a browser-only explorer. It does not connect to a running backend. GitHub Pages publishes the `docs/` folder from `main`, without a build step.
+
+---
+
 # 🧭 Request Capture Proxy
 
 Debug SAML/API-gateway flows by logging the real HTTP traffic end to end.
